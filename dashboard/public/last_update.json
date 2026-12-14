@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-07T16:51:17+00:00",
+  "timestamp": "2026-12-14T22:16:08+00:00",
   "total_geometrias": 777,
-  "embalses_con_datos": 293,
-  "embalses_sin_datos": 484,
-  "precio_omie_eur_mwh": 225.13,
-  "estaciones_caudal": 96
+  "embalses_con_datos": 294,
+  "embalses_sin_datos": 483,
+  "precio_omie_eur_mwh": 220.56,
+  "estaciones_caudal": 83
 }
