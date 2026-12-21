@@ -2,37 +2,37 @@
   {
     "nombre": "Pedro Marín",
     "cuenca": "Guadalquivir",
-    "caudal": 1.23
+    "caudal": 6.85
   },
   {
     "nombre": "A08 Río Gdquivir Mengíbar",
     "cuenca": "Guadalquivir",
-    "caudal": 5.86
+    "caudal": 5.95
   },
   {
     "nombre": "Marmolejo",
     "cuenca": "Guadalquivir",
-    "caudal": 1.5
+    "caudal": 32.49
   },
   {
     "nombre": "El Carpio",
     "cuenca": "Guadalquivir",
-    "caudal": 3.95
+    "caudal": 18.78
   },
   {
     "nombre": "Villafranca",
     "cuenca": "Guadalquivir",
-    "caudal": 1.0
+    "caudal": 22.38
   },
   {
     "nombre": "Fuente Palmera",
     "cuenca": "Guadalquivir",
-    "caudal": 4.46
+    "caudal": 18.01
   },
   {
     "nombre": "E53 Peñaflor",
     "cuenca": "Guadalquivir",
-    "caudal": 3.92
+    "caudal": 40.69
   },
   {
     "nombre": "Alcalá Del Río",
@@ -42,107 +42,107 @@
   {
     "nombre": "A15 Río Genil Loja",
     "cuenca": "Guadalquivir",
-    "caudal": 6.11
+    "caudal": 9.74
   },
   {
     "nombre": "I15 El Villar",
     "cuenca": "Guadalquivir",
-    "caudal": 3.1
+    "caudal": 5.31
   },
   {
     "nombre": "Río Miño En Cela Brazo Izquierdo",
     "cuenca": "Miño-sil",
-    "caudal": 1.99
+    "caudal": 16.12
   },
   {
     "nombre": "Río Miño En Cela Brazo Derecho",
     "cuenca": "Miño-sil",
-    "caudal": 3.07
+    "caudal": 20.22
   },
   {
     "nombre": "Río Ladra En Begonte",
     "cuenca": "Miño-sil",
-    "caudal": 4.56
+    "caudal": 66.47
   },
   {
     "nombre": "Río Sarria En Pobra De San Xulián",
     "cuenca": "Miño-sil",
-    "caudal": 1.09
+    "caudal": 6.8
   },
   {
     "nombre": "Río Neira En Páramo (o)",
     "cuenca": "Miño-sil",
-    "caudal": 4.17
+    "caudal": 17.59
   },
   {
     "nombre": "Río Cúa En Quilós",
     "cuenca": "Miño-sil",
-    "caudal": 5.3
+    "caudal": 19.67
   },
   {
     "nombre": "Río Sil En O Barco",
     "cuenca": "Miño-sil",
-    "caudal": 75.13
+    "caudal": 103.62
   },
   {
     "nombre": "Río Cabe En Monforte",
     "cuenca": "Miño-sil",
-    "caudal": 1.81
+    "caudal": 7.47
   },
   {
     "nombre": "Río Arnoia En Arnoia",
     "cuenca": "Miño-sil",
-    "caudal": 3.2
+    "caudal": 10.96
   },
   {
     "nombre": "Río Tea En Ponteareas",
     "cuenca": "Miño-sil",
-    "caudal": 13.7
+    "caudal": 28.47
   },
   {
     "nombre": "Río Limia En Ponteliñares",
     "cuenca": "Miño-sil",
-    "caudal": 1.03
+    "caudal": 3.98
   },
   {
     "nombre": "Río Miño En Lugo",
     "cuenca": "Miño-sil",
-    "caudal": 9.21
+    "caudal": 126.76
   },
   {
     "nombre": "Río Miño En Ourense",
     "cuenca": "Miño-sil",
-    "caudal": 441.08
+    "caudal": 127.4
   },
   {
     "nombre": "Cabecera Canal Alto Taibilla",
     "cuenca": "Segura",
-    "caudal": 1.071
+    "caudal": 1.074
   },
   {
     "nombre": "Cola Ats",
     "cuenca": "Segura",
-    "caudal": 0.04
+    "caudal": 0.041
   },
   {
     "nombre": "Cabecera Canal De Hellín",
     "cuenca": "Segura",
-    "caudal": 0.952
+    "caudal": 1.041
   },
   {
     "nombre": "Río Mundo Azud De Liétor",
     "cuenca": "Segura",
-    "caudal": 2.728
+    "caudal": 6.933
   },
   {
     "nombre": "Canal De Hellín A La Altura De Talave",
     "cuenca": "Segura",
-    "caudal": 0.278
+    "caudal": 0.313
   },
   {
     "nombre": "Cabecera Cpmi",
     "cuenca": "Segura",
-    "caudal": 10.059
+    "caudal": 3.8
   },
   {
     "nombre": "Cpmd",
@@ -162,22 +162,22 @@
   {
     "nombre": "Detraído Del Cpmi Por Etap Campotéjar",
     "cuenca": "Segura",
-    "caudal": 0.424
+    "caudal": 0.378
   },
   {
     "nombre": "Aforador Cabecera Canal Crevillente",
     "cuenca": "Segura",
-    "caudal": 2.671
+    "caudal": 0.9
   },
   {
     "nombre": "Cpmd Lorca",
     "cuenca": "Segura",
-    "caudal": 1.887
+    "caudal": 2.071
   },
   {
     "nombre": "A Balsón/etap De Lorca",
     "cuenca": "Segura",
-    "caudal": 0.446
+    "caudal": 0.477
   },
   {
     "nombre": "Bombeo Al Embalse De Algeciras",
@@ -187,12 +187,12 @@
   {
     "nombre": "Tubería Izquierda (sifón Orihuela)",
     "cuenca": "Segura",
-    "caudal": 2.403
+    "caudal": 0.633
   },
   {
     "nombre": "Tubería Derecha (sifón Orihuela)",
     "cuenca": "Segura",
-    "caudal": 2.008
+    "caudal": 0.325
   },
   {
     "nombre": "Salida Directa Río Segura Agabj Sifón Orihuela",
@@ -202,12 +202,12 @@
   {
     "nombre": "Tuberías (sifón Orihuela)",
     "cuenca": "Segura",
-    "caudal": 4.411
+    "caudal": 0.958
   },
   {
     "nombre": "Salida Huertos+norias+ptamurcia (sifón Orihuela)",
     "cuenca": "Segura",
-    "caudal": 0.0
+    "caudal": 0.19
   },
   {
     "nombre": "Salida Ac.alquibla (sifón Orihuela)",
@@ -217,12 +217,12 @@
   {
     "nombre": "Río Segura Azud De Los Huertos",
     "cuenca": "Segura",
-    "caudal": 3.828
+    "caudal": 3.199
   },
   {
     "nombre": "Río Segura Aguas Abajo Sifón Orihuela",
     "cuenca": "Segura",
-    "caudal": 3.828
+    "caudal": 3.503
   },
   {
     "nombre": "Salida Ac.huertos (sifón Orihuela)",
@@ -232,7 +232,7 @@
   {
     "nombre": "Sal.río Segura Azud Norias (sifón Orihuela)",
     "cuenca": "Segura",
-    "caudal": 0.0
+    "caudal": 0.19
   },
   {
     "nombre": "Salida Toma Acequias (sifón Orihuela)",
@@ -242,12 +242,12 @@
   {
     "nombre": "Cpmi Salida Sifón Orihuela",
     "cuenca": "Segura",
-    "caudal": 4.411
+    "caudal": 0.464
   },
   {
     "nombre": "Salida Directa Río Segura Agarrb Sifón Orihuela",
     "cuenca": "Segura",
-    "caudal": 0.0
+    "caudal": 0.304
   },
   {
     "nombre": "Sal.ac.huertos (sifón Orihuela)(topológico)",
@@ -257,7 +257,7 @@
   {
     "nombre": "Río Segura Jacarilla",
     "cuenca": "Segura",
-    "caudal": 2.832
+    "caudal": 3.125
   },
   {
     "nombre": "Aforador Canal D. F. Pedrera (derramador)",
@@ -272,27 +272,27 @@
   {
     "nombre": "Toma Canal Rlmi",
     "cuenca": "Segura",
-    "caudal": 0.42
+    "caudal": 0.413
   },
   {
     "nombre": "Canal De Alimentación Embalse La Pedrera",
     "cuenca": "Segura",
-    "caudal": 4.254
+    "caudal": 0.485
   },
   {
     "nombre": "Vertedero Pared Gruesa Cccc",
     "cuenca": "Segura",
-    "caudal": 2.069
+    "caudal": 1.052
   },
   {
     "nombre": "Cccc (vertedero + Compuerta Taintor)",
     "cuenca": "Segura",
-    "caudal": 2.069
+    "caudal": 1.052
   },
   {
     "nombre": "Desagüe Embalse De La Pedrera",
     "cuenca": "Segura",
-    "caudal": 3.217
+    "caudal": 2.207
   },
   {
     "nombre": "Derramador Salida Pedrera",
@@ -302,7 +302,7 @@
   {
     "nombre": "Cpmi-santomera (aguas Abajo Partidor)",
     "cuenca": "Segura",
-    "caudal": 5.543
+    "caudal": 2.287
   },
   {
     "nombre": "Derivado Desde Cpmi A Canal De Abanilla",
@@ -312,17 +312,17 @@
   {
     "nombre": "Cpmi Aguas Arriba Partidor-santomera",
     "cuenca": "Segura",
-    "caudal": 8.213
+    "caudal": 3.187
   },
   {
     "nombre": "En Canal De Crevillente (torrealta)",
     "cuenca": "Segura",
-    "caudal": 2.328
+    "caudal": 0.574
   },
   {
     "nombre": "Detraído C. Crevillente Por Etap Torrealta",
     "cuenca": "Segura",
-    "caudal": 0.0
+    "caudal": 0.42
   },
   {
     "nombre": "En Impulsión A Embalse De Crevillente",
@@ -332,32 +332,32 @@
   {
     "nombre": "Salida Embalse De Crevillente Por Toma",
     "cuenca": "Segura",
-    "caudal": 0.195
+    "caudal": 0.508
   },
   {
     "nombre": "By-pass Embalse De Crevillente",
     "cuenca": "Segura",
-    "caudal": 1.005
+    "caudal": 3.263
   },
   {
     "nombre": "Impulsión+by-pass A Embalse De Crevillente",
     "cuenca": "Segura",
-    "caudal": 1.005
+    "caudal": 3.263
   },
   {
     "nombre": "Salida Canal De Crevillente A Rlmi",
     "cuenca": "Segura",
-    "caudal": 1.199
+    "caudal": 3.772
   },
   {
     "nombre": "Aforador Cola Cpmd",
     "cuenca": "Segura",
-    "caudal": 0.568
+    "caudal": 0.893
   },
   {
     "nombre": "Vertedero Pared Delgada En Cpcc",
     "cuenca": "Segura",
-    "caudal": 2.023
+    "caudal": 0.996
   },
   {
     "nombre": "Aforador Canal De La Pedrera",
@@ -367,7 +367,7 @@
   {
     "nombre": "Etap La Pedrera",
     "cuenca": "Segura",
-    "caudal": 1.149
+    "caudal": 1.155
   },
   {
     "nombre": "Salida",
@@ -382,7 +382,7 @@
   {
     "nombre": "Trasvase",
     "cuenca": "Tajo",
-    "caudal": 22.19
+    "caudal": 22.12
   },
   {
     "nombre": "Canal",
@@ -397,12 +397,12 @@
   {
     "nombre": "Nive Canal Salida",
     "cuenca": "Tajo",
-    "caudal": -0.44
+    "caudal": 0.0
   },
   {
     "nombre": "Circulante",
     "cuenca": "Tajo",
-    "caudal": 0.03
+    "caudal": 0.0
   },
   {
     "nombre": "Canal Iib",
@@ -413,5 +413,125 @@
     "nombre": "Canal Iiib",
     "cuenca": "Tajo",
     "caudal": 0.0
+  },
+  {
+    "nombre": "Eo - El Llano",
+    "cuenca": "Cantábrica",
+    "caudal": 0.48
+  },
+  {
+    "nombre": "Navia - Ponte Da Murias",
+    "cuenca": "Cantábrica",
+    "caudal": 0.69
+  },
+  {
+    "nombre": "Navia - San Pelayo",
+    "cuenca": "Cantábrica",
+    "caudal": 5.39
+  },
+  {
+    "nombre": "Esva - Trevías",
+    "cuenca": "Cantábrica",
+    "caudal": 0.73
+  },
+  {
+    "nombre": "Narcea - Regla De Corias",
+    "cuenca": "Cantábrica",
+    "caudal": 0.54
+  },
+  {
+    "nombre": "Pigüeña - Almurfe",
+    "cuenca": "Cantábrica",
+    "caudal": 0.19
+  },
+  {
+    "nombre": "Pigüeña - Canal Pigüeña",
+    "cuenca": "Cantábrica",
+    "caudal": 1.12
+  },
+  {
+    "nombre": "Nalón - Sama De Langreo",
+    "cuenca": "Cantábrica",
+    "caudal": 0.6
+  },
+  {
+    "nombre": "Trubia - Trubia (machón)",
+    "cuenca": "Cantábrica",
+    "caudal": 0.3
+  },
+  {
+    "nombre": "Ponga - Santillán",
+    "cuenca": "Cantábrica",
+    "caudal": 0.16
+  },
+  {
+    "nombre": "Piloña - Arriondas - Piloña",
+    "cuenca": "Cantábrica",
+    "caudal": 0.71
+  },
+  {
+    "nombre": "Sella - Arriondas - Sella",
+    "cuenca": "Cantábrica",
+    "caudal": 1.12
+  },
+  {
+    "nombre": "Casaño - Las Arenas",
+    "cuenca": "Cantábrica",
+    "caudal": 0.28
+  },
+  {
+    "nombre": "Deva - Panes",
+    "cuenca": "Cantábrica",
+    "caudal": 0.94
+  },
+  {
+    "nombre": "Miera - Liérganes",
+    "cuenca": "Cantábrica",
+    "caudal": 0.49
+  },
+  {
+    "nombre": "Gándara - La Gándara",
+    "cuenca": "Cantábrica",
+    "caudal": 0.26
+  },
+  {
+    "nombre": "Ibaizabal - Lemoa - Ibaizabal",
+    "cuenca": "Cantábrica",
+    "caudal": 0.52
+  },
+  {
+    "nombre": "Arratia - Lemoa - Arratia",
+    "cuenca": "Cantábrica",
+    "caudal": 0.19
+  },
+  {
+    "nombre": "Araxes - Betelu",
+    "cuenca": "Cantábrica",
+    "caudal": 0.21
+  },
+  {
+    "nombre": "Oria - Lasarte",
+    "cuenca": "Cantábrica",
+    "caudal": 1.47
+  },
+  {
+    "nombre": "Baztán - Elizondo",
+    "cuenca": "Cantábrica",
+    "caudal": 0.07
+  },
+  {
+    "nombre": "Bidasoa - Legasa",
+    "cuenca": "Cantábrica",
+    "caudal": 0.72
+  },
+  {
+    "nombre": "Bidasoa - Bera - Bidasoa",
+    "cuenca": "Cantábrica",
+    "caudal": 1.7
+  },
+  {
+    "nombre": "Bidasoa - Endarlatsa",
+    "cuenca": "Cantábrica",
+    "caudal": 0.96
   }
 ]
